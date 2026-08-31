@@ -214,3 +214,5 @@ propnexus/
 ## 8. Ownership & License
 
 Proprietary enterprise software. All rights reserved. PropNexus Engineering 2026.
+
+<!-- Feature branch updated: feature/rera-compliance-escrow-engine -->
