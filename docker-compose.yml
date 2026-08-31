@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  propnexus-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: propnexus-platform
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      - PROJECT_NAME=PropNexus Enterprise Real Estate Platform
+      - PROJECT_VERSION=2.0.0
+      - ENVIRONMENT=production
+      - HOST=0.0.0.0
+      - PORT=8000
+    volumes:
+      - propnexus_data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  propnexus_data:
+    driver: local
