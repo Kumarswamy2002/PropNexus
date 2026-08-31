@@ -222,3 +222,5 @@ Proprietary enterprise software. All rights reserved. PropNexus Engineering 2026
 <!-- Feature branch updated: feature/omnichannel-portal-connectors -->
 
 <!-- Feature branch updated: feature/dynamic-cost-sheet-and-bba -->
+
+<!-- Feature branch updated: feature/spatial-gis-vastu-intelligence -->
