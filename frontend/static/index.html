@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PropNexus | Enterprise Real Estate CRM & Sales Platform</title>
+  <meta name="description" content="Enterprise Multi-Tenant Real Estate CRM, Inventory Hold Concurrency Engine, AI Matching, Milestone Payments and Broker Management Platform.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- PropNexus Core Design System Stylesheet -->
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div id="app-root">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-logo">
+          <i class="fa-solid fa-building-circle-check"></i>
+        </div>
+        <div class="brand-title">
+          <span class="brand-name">PropNexus</span>
+          <span class="brand-subtitle">Enterprise Cloud</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <!-- Executive & Analytics -->
+        <div class="nav-group">
+          <div class="nav-group-label">Executive & BI</div>
+          <ul class="nav-list">
+            <li class="nav-item active" data-view="dashboard">
+              <i class="fa-solid fa-chart-pie"></i>
+              <span>Dashboard & BI</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Leads & Customer 360 -->
+        <div class="nav-group">
+          <div class="nav-group-label">Lead & Customer 360</div>
+          <ul class="nav-list">
+            <li class="nav-item" data-view="leads">
+              <i class="fa-solid fa-users-viewfinder"></i>
+              <span>Lead Intelligence</span>
+              <span class="nav-badge badge-hot">Hot AI</span>
+            </li>
+            <li class="nav-item" data-view="customer-360">
+              <i class="fa-solid fa-circle-user"></i>
+              <span>Customer 360 Vault</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Inventory & Properties -->
+        <div class="nav-group">
+          <div class="nav-group-label">Properties & Inventory</div>
+          <ul class="nav-list">
+            <li class="nav-item" data-view="projects">
+              <i class="fa-solid fa-city"></i>
+              <span>Project Portfolio</span>
+            </li>
+            <li class="nav-item" data-view="inventory">
+              <i class="fa-solid fa-table-cells-large"></i>
+              <span>2D Unit Grid & Locks</span>
+              <span class="nav-badge">Live Hold</span>
+            </li>
+            <li class="nav-item" data-view="matching">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <span>AI Property Matcher</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Sales & Deals -->
+        <div class="nav-group">
+          <div class="nav-group-label">Sales Operations</div>
+          <ul class="nav-list">
+            <li class="nav-item" data-view="pipeline">
+              <i class="fa-solid fa-bars-staggered"></i>
+              <span>Opportunity Kanban</span>
+            </li>
+            <li class="nav-item" data-view="site-visits">
+              <i class="fa-solid fa-car-side"></i>
+              <span>Site Visits Dispatch</span>
+            </li>
+            <li class="nav-item" data-view="bookings">
+              <i class="fa-solid fa-file-signature"></i>
+              <span>Bookings & Quotes</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Finance & Partners -->
+        <div class="nav-group">
+          <div class="nav-group-label">Finance & Partners</div>
+          <ul class="nav-list">
+            <li class="nav-item" data-view="finance">
+              <i class="fa-solid fa-money-check-dollar"></i>
+              <span>Milestone CLP Ledger</span>
+            </li>
+            <li class="nav-item" data-view="commissions">
+              <i class="fa-solid fa-handshake"></i>
+              <span>Broker & Partner Hub</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Dedicated Portals -->
+        <div class="nav-group">
+          <div class="nav-group-label">Dedicated Portals</div>
+          <ul class="nav-list">
+            <li class="nav-item" data-view="customer-portal">
+              <i class="fa-solid fa-house-user"></i>
+              <span>Customer Journey</span>
+            </li>
+            <li class="nav-item" data-view="agent-workspace">
+              <i class="fa-solid fa-headset"></i>
+              <span>Agent Speed Desk</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Governance & Admin -->
+        <div class="nav-group">
+          <div class="nav-group-label">Governance & System</div>
+          <ul class="nav-list">
+            <li class="nav-item" data-view="workflows">
+              <i class="fa-solid fa-bolt"></i>
+              <span>Workflow Automations</span>
+            </li>
+            <li class="nav-item" data-view="documents">
+              <i class="fa-solid fa-folder-open"></i>
+              <span>Document Vault</span>
+            </li>
+            <li class="nav-item" data-view="audit">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>Immutable Audit Trail</span>
+            </li>
+            <li class="nav-item" data-view="settings">
+              <i class="fa-solid fa-gears"></i>
+              <span>Settings & RBAC</span>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="tenant-badge-pill">
+          <span class="tenant-dot"></span>
+          <span>Apex Realty Holdings (KA RERA)</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+      <!-- Top Header -->
+      <header class="top-header">
+        <div class="header-left">
+          <div class="view-title-wrap">
+            <h1 class="view-heading" id="view-title">
+              <i class="fa-solid fa-chart-pie" style="color:var(--primary-500);"></i> Executive & Operations BI
+            </h1>
+            <span class="view-subheading" id="view-subheading">Real-time sales velocity, pipeline values, and project inventory status</span>
+          </div>
+
+          <!-- Global Quick Search -->
+          <div class="search-box-wrap">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" class="search-input" id="global-search-input" placeholder="Search units, leads, buyers, projects...">
+          </div>
+        </div>
+
+        <div class="header-right">
+          <!-- Live Hold Watcher Pill -->
+          <div class="live-hold-badge" onclick="App.navigate('inventory')">
+            <span class="pulse-dot"></span>
+            <span>Concurrency Hold Engine Active</span>
+          </div>
+
+          <!-- Persona / Role Switcher -->
+          <div class="persona-selector" id="persona-switcher-btn" title="Click to Switch Stakeholder Persona">
+            <div class="persona-avatar" id="current-persona-avatar">A</div>
+            <div class="persona-info">
+              <span class="persona-name" id="current-persona-name">Alexander Wright</span>
+              <span class="persona-role-badge" id="current-persona-role">SUPER ADMIN</span>
+            </div>
+            <i class="fa-solid fa-chevron-down" style="font-size:0.75rem; color:var(--text-muted); margin-left:4px;"></i>
+          </div>
+
+          <!-- Notification Bell -->
+          <button class="header-icon-btn" title="Notifications" onclick="Utils.showToast('You have 3 real-time milestone & hold alerts.', 'info')">
+            <i class="fa-solid fa-bell"></i>
+            <span class="notification-count">3</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Dynamic View Container -->
+      <main id="app-view">
+        <!-- Rendered dynamically by app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Reusable Generic Modal -->
+  <div class="modal-backdrop" id="generic-modal-backdrop">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="generic-modal-title">Modal Title</h3>
+        <button class="modal-close-btn" onclick="App.closeModal()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body" id="generic-modal-body">
+        <!-- Modal body content -->
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" onclick="App.closeModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Real-Time Toast Container -->
+  <div id="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="/static/js/utils.js"></script>
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
