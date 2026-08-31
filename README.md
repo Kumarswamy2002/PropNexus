@@ -224,3 +224,5 @@ Proprietary enterprise software. All rights reserved. PropNexus Engineering 2026
 <!-- Feature branch updated: feature/dynamic-cost-sheet-and-bba -->
 
 <!-- Feature branch updated: feature/spatial-gis-vastu-intelligence -->
+
+<!-- Feature branch updated: feature/customer-home-journey-portal -->
